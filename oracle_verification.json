@@ -1,0 +1,691 @@
+{
+  "status": "PASS",
+  "oracle_version": "23.26.4.0.0",
+  "table_counts": {
+    "dim_date": 793,
+    "dim_hotel": 2,
+    "dim_channel": 5,
+    "dim_country": 178,
+    "dim_deposit": 3,
+    "dim_lead": 4,
+    "fact_booking": 118675
+  },
+  "bookings": 118675,
+  "canceled": 44189,
+  "cancellation_rate_pct": 37.2353,
+  "checks": [
+    {
+      "view": "v_monthly_cancellation",
+      "groups": 26,
+      "status": "PASS"
+    },
+    {
+      "view": "v_channel_cancellation",
+      "groups": 5,
+      "status": "PASS"
+    },
+    {
+      "view": "v_lead_cancellation",
+      "groups": 4,
+      "status": "PASS"
+    }
+  ],
+  "query_results": [
+    {
+      "query": 1,
+      "columns": [
+        "bookings",
+        "canceled",
+        "cancellation_rate_pct"
+      ],
+      "rows": [
+        [
+          118675,
+          44189,
+          37.2353
+        ]
+      ]
+    },
+    {
+      "query": 2,
+      "columns": [
+        "arrival_month",
+        "bookings",
+        "canceled",
+        "cancellation_rate_pct"
+      ],
+      "rows": [
+        [
+          "2015-07",
+          2756,
+          1259,
+          45.6821
+        ],
+        [
+          "2015-08",
+          3869,
+          1598,
+          41.3027
+        ],
+        [
+          "2015-09",
+          5103,
+          2094,
+          41.0347
+        ],
+        [
+          "2015-10",
+          4920,
+          1732,
+          35.2033
+        ],
+        [
+          "2015-11",
+          2315,
+          486,
+          20.9935
+        ],
+        [
+          "2015-12",
+          2879,
+          972,
+          33.7617
+        ],
+        [
+          "2016-01",
+          2221,
+          554,
+          24.9437
+        ],
+        [
+          "2016-02",
+          3862,
+          1332,
+          34.4899
+        ],
+        [
+          "2016-03",
+          4785,
+          1475,
+          30.8255
+        ],
+        [
+          "2016-04",
+          5400,
+          2058,
+          38.1111
+        ],
+        [
+          "2016-05",
+          5416,
+          1914,
+          35.3397
+        ],
+        [
+          "2016-06",
+          5260,
+          2094,
+          39.8099
+        ],
+        [
+          "2016-07",
+          4544,
+          1498,
+          32.9665
+        ],
+        [
+          "2016-08",
+          5042,
+          1825,
+          36.196
+        ],
+        [
+          "2016-09",
+          5382,
+          2021,
+          37.5511
+        ],
+        [
+          "2016-10",
+          6154,
+          2513,
+          40.8352
+        ],
+        [
+          "2016-11",
+          4408,
+          1635,
+          37.0917
+        ],
+        [
+          "2016-12",
+          3816,
+          1395,
+          36.5566
+        ],
+        [
+          "2017-01",
+          3655,
+          1250,
+          34.1997
+        ],
+        [
+          "2017-02",
+          4145,
+          1356,
+          32.7141
+        ],
+        [
+          "2017-03",
+          4943,
+          1672,
+          33.8256
+        ],
+        [
+          "2017-04",
+          5651,
+          2458,
+          43.4967
+        ],
+        [
+          "2017-05",
+          6296,
+          2761,
+          43.8532
+        ],
+        [
+          "2017-06",
+          5637,
+          2439,
+          43.2677
+        ],
+        [
+          "2017-07",
+          5301,
+          1984,
+          37.4269
+        ],
+        [
+          "2017-08",
+          4915,
+          1814,
+          36.9074
+        ]
+      ]
+    },
+    {
+      "query": 3,
+      "columns": [
+        "distribution_channel",
+        "bookings",
+        "canceled",
+        "cancellation_rate_pct"
+      ],
+      "rows": [
+        [
+          "Corporate",
+          6597,
+          1462,
+          22.1616
+        ],
+        [
+          "Direct",
+          14479,
+          2552,
+          17.6255
+        ],
+        [
+          "GDS",
+          190,
+          37,
+          19.4737
+        ],
+        [
+          "TA/TO",
+          97404,
+          40134,
+          41.2036
+        ],
+        [
+          "Undefined",
+          5,
+          4,
+          80
+        ]
+      ]
+    },
+    {
+      "query": 4,
+      "columns": [
+        "lead_band",
+        "bookings",
+        "canceled",
+        "cancellation_rate_pct"
+      ],
+      "rows": [
+        [
+          "0-7",
+          19290,
+          1879,
+          9.7408
+        ],
+        [
+          "8-30",
+          18863,
+          5277,
+          27.9754
+        ],
+        [
+          "31-90",
+          29459,
+          11137,
+          37.8051
+        ],
+        [
+          "91+",
+          51063,
+          25896,
+          50.7138
+        ]
+      ]
+    },
+    {
+      "query": 5,
+      "columns": [
+        "hotel",
+        "distribution_channel",
+        "lead_band",
+        "deposit_type",
+        "bookings",
+        "canceled",
+        "cancellation_rate_pct"
+      ],
+      "rows": [
+        [
+          "City Hotel",
+          "TA/TO",
+          "31-90",
+          "Non Refund",
+          2021,
+          2021,
+          100
+        ],
+        [
+          "City Hotel",
+          "TA/TO",
+          "8-30",
+          "Non Refund",
+          419,
+          419,
+          100
+        ],
+        [
+          "Resort Hotel",
+          "Corporate",
+          "91+",
+          "Non Refund",
+          186,
+          186,
+          100
+        ],
+        [
+          "Resort Hotel",
+          "TA/TO",
+          "31-90",
+          "Non Refund",
+          181,
+          181,
+          100
+        ],
+        [
+          "City Hotel",
+          "Direct",
+          "91+",
+          "Non Refund",
+          107,
+          107,
+          100
+        ],
+        [
+          "City Hotel",
+          "TA/TO",
+          "91+",
+          "Non Refund",
+          9992,
+          9989,
+          99.97
+        ],
+        [
+          "Resort Hotel",
+          "Direct",
+          "91+",
+          "Non Refund",
+          250,
+          248,
+          99.2
+        ],
+        [
+          "City Hotel",
+          "Corporate",
+          "31-90",
+          "Non Refund",
+          155,
+          151,
+          97.4194
+        ],
+        [
+          "City Hotel",
+          "Corporate",
+          "8-30",
+          "Non Refund",
+          34,
+          33,
+          97.0588
+        ],
+        [
+          "Resort Hotel",
+          "TA/TO",
+          "91+",
+          "Non Refund",
+          999,
+          958,
+          95.8959
+        ],
+        [
+          "City Hotel",
+          "Corporate",
+          "0-7",
+          "Non Refund",
+          65,
+          61,
+          93.8462
+        ],
+        [
+          "City Hotel",
+          "Corporate",
+          "91+",
+          "Non Refund",
+          32,
+          25,
+          78.125
+        ],
+        [
+          "City Hotel",
+          "TA/TO",
+          "91+",
+          "No Deposit",
+          23324,
+          9121,
+          39.1056
+        ],
+        [
+          "Resort Hotel",
+          "TA/TO",
+          "91+",
+          "No Deposit",
+          12121,
+          4456,
+          36.7626
+        ],
+        [
+          "Resort Hotel",
+          "Corporate",
+          "31-90",
+          "No Deposit",
+          455,
+          157,
+          34.5055
+        ],
+        [
+          "City Hotel",
+          "TA/TO",
+          "31-90",
+          "No Deposit",
+          16848,
+          5688,
+          33.7607
+        ],
+        [
+          "Resort Hotel",
+          "TA/TO",
+          "31-90",
+          "No Deposit",
+          6567,
+          2178,
+          33.1658
+        ],
+        [
+          "City Hotel",
+          "Corporate",
+          "31-90",
+          "No Deposit",
+          403,
+          124,
+          30.7692
+        ],
+        [
+          "City Hotel",
+          "TA/TO",
+          "8-30",
+          "No Deposit",
+          9884,
+          2990,
+          30.2509
+        ],
+        [
+          "City Hotel",
+          "GDS",
+          "31-90",
+          "No Deposit",
+          42,
+          10,
+          23.8095
+        ],
+        [
+          "Resort Hotel",
+          "TA/TO",
+          "8-30",
+          "No Deposit",
+          4429,
+          1051,
+          23.73
+        ],
+        [
+          "City Hotel",
+          "Corporate",
+          "91+",
+          "No Deposit",
+          310,
+          73,
+          23.5484
+        ],
+        [
+          "City Hotel",
+          "GDS",
+          "8-30",
+          "No Deposit",
+          63,
+          14,
+          22.2222
+        ],
+        [
+          "City Hotel",
+          "Direct",
+          "31-90",
+          "No Deposit",
+          1271,
+          281,
+          22.1086
+        ],
+        [
+          "Resort Hotel",
+          "Direct",
+          "31-90",
+          "No Deposit",
+          1459,
+          294,
+          20.1508
+        ],
+        [
+          "City Hotel",
+          "Direct",
+          "91+",
+          "No Deposit",
+          1377,
+          274,
+          19.8983
+        ],
+        [
+          "City Hotel",
+          "Direct",
+          "8-30",
+          "No Deposit",
+          1289,
+          254,
+          19.7052
+        ],
+        [
+          "City Hotel",
+          "Corporate",
+          "8-30",
+          "No Deposit",
+          824,
+          159,
+          19.2961
+        ],
+        [
+          "Resort Hotel",
+          "Direct",
+          "91+",
+          "No Deposit",
+          1813,
+          349,
+          19.2499
+        ],
+        [
+          "Resort Hotel",
+          "Direct",
+          "8-30",
+          "No Deposit",
+          1202,
+          226,
+          18.802
+        ],
+        [
+          "Resort Hotel",
+          "Corporate",
+          "91+",
+          "No Deposit",
+          426,
+          79,
+          18.5446
+        ],
+        [
+          "Resort Hotel",
+          "Corporate",
+          "8-30",
+          "No Deposit",
+          649,
+          101,
+          15.5624
+        ],
+        [
+          "City Hotel",
+          "TA/TO",
+          "0-7",
+          "No Deposit",
+          6212,
+          782,
+          12.5885
+        ],
+        [
+          "City Hotel",
+          "GDS",
+          "0-7",
+          "No Deposit",
+          80,
+          9,
+          11.25
+        ],
+        [
+          "City Hotel",
+          "Direct",
+          "0-7",
+          "No Deposit",
+          2627,
+          285,
+          10.8489
+        ],
+        [
+          "City Hotel",
+          "Corporate",
+          "0-7",
+          "No Deposit",
+          1548,
+          149,
+          9.6253
+        ],
+        [
+          "Resort Hotel",
+          "Direct",
+          "91+",
+          "Refundable",
+          94,
+          8,
+          8.5106
+        ],
+        [
+          "Resort Hotel",
+          "Corporate",
+          "0-7",
+          "No Deposit",
+          1440,
+          111,
+          7.7083
+        ],
+        [
+          "Resort Hotel",
+          "Direct",
+          "0-7",
+          "No Deposit",
+          2945,
+          191,
+          6.4856
+        ],
+        [
+          "Resort Hotel",
+          "TA/TO",
+          "0-7",
+          "No Deposit",
+          4308,
+          245,
+          5.6871
+        ]
+      ]
+    },
+    {
+      "query": 6,
+      "columns": [
+        "duplicate_candidates",
+        "zero_nights"
+      ],
+      "rows": [
+        [
+          31930,
+          0
+        ]
+      ]
+    },
+    {
+      "query": 7,
+      "columns": [
+        "sensitivity_rate"
+      ],
+      "rows": [
+        [
+          27.6627
+        ]
+      ]
+    }
+  ]
+}
